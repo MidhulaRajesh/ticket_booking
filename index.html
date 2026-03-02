@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Railway Ticket Booking Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <h1>Railway Ticket Booking</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Dashboard</a></li>
+                    <li><a href="#">Book Ticket</a></li>
+                    <li><a href="#">My Bookings</a></li>
+                    <li><a href="#">Profile</a></li>
+                    <li><a href="#">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="container dashboard">
+            <section class="stats">
+                <div class="card">
+                    <h2>Total Trains</h2>
+                    <p id="totalTrains">0</p>
+                </div>
+                <div class="card">
+                    <h2>Tickets Booked</h2>
+                    <p id="ticketsBooked">0</p>
+                </div>
+                <div class="card">
+                    <h2>Upcoming Journeys</h2>
+                    <p id="upcomingJourneys">0</p>
+                </div>
+            </section>
+            <section class="actions">
+                <button onclick="bookTicket()">Book New Ticket</button>
+                <button onclick="viewBookings()">View My Bookings</button>
+            </section>
+            <section class="recent-bookings">
+                <h2>Recent Bookings</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Train</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recentBookings">
+                        <!-- JS will populate -->
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Online Railway Ticket Booking System</p>
+        </div>
+    </footer>
+    <script src="dashboard.js"></script>
+</body>
+</html>
